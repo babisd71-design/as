@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Άσκηση Αντιστοίχισης — Η Κωνσταντινούπολη</title>
+<style>
+body { font-family: "DejaVu Sans", Arial, sans-serif; background:#fff; color:#111; margin:0; padding:20px; }
+.container { max-width:900px; margin:auto; }
+h1 { text-align:center; font-size:1.5rem; margin-bottom:5px; color:#004080; }
+.subtitle { text-align:center; font-size:0.95rem; margin-bottom:20px; font-style:italic; color:#0077cc; }
+table { width:100%; border-collapse:collapse; }
+tr:nth-child(odd) { background:#f0f8ff; }
+tr:nth-child(even) { background:#e0f7ff; }
+td { padding:8px; vertical-align:middle; border:1px solid #000; }
+select { width:100%; padding:6px; font-size:1rem; border-radius:6px; border:2px solid #000; }
+button { padding:10px 16px; font-size:1rem; border-radius:8px; border:2px solid #000; background:#0077cc; color:#fff; cursor:pointer; margin-top:12px; transition:0.2s; }
+button:hover { background:#005fa3; }
+.correct { background:#b2f7b2; }
+.wrong { background:#f9b5b5; }
+footer { text-align:center; margin-top:20px; font-size:0.85rem; color:#004080; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Η Κωνσταντινούπολη των Βυζαντινών — Άσκηση Αντιστοίχισης</h1>
+  <div class="subtitle">Δημιουργός: <strong>ΧΑΡΑΛΑΜΠΟΣ ΔΙΑΜΑΝΤΗΣ</strong></div>
+  <p>Διάβασε κάθε πρόταση και διάλεξε από το dropdown τη σωστή απάντηση. Στο τέλος πάτησε "Έλεγχος".</p>
+
+  <table>
+    <tr><td>1. Η πόλη ήταν χτισμένη σε επτά λόφους.</td>
+        <td>
+          <select data-answer="Επτάλοφη (επτά λόφοι)">
+            <option value="">--Επιλογή--</option>
+            <option>Επτάλοφη (επτά λόφοι)</option>
+            <option>Μέση λεωφόρος</option>
+            <option>Πλατείες και αγορές</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>2. Οι θάλασσες που την περιέβαλλαν.</td>
+        <td>
+          <select data-answer="Βόσπορος, Προποντίδα, Κεράτιος κόλπος">
+            <option value="">--Επιλογή--</option>
+            <option>Βόσπορος, Προποντίδα, Κεράτιος κόλπος</option>
+            <option>Ισθμός Κορίνθου</option>
+            <option>Αιγαίο Πέλαγος</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>3. Ο χώρος συνάντησης και επικοινωνίας των Βυζαντινών.</td>
+        <td>
+          <select data-answer="Πλατείες και αγορές">
+            <option value="">--Επιλογή--</option>
+            <option>Πλατείες και αγορές</option>
+            <option>Τοξωτές στοές</option>
+            <option>Μέση λεωφόρος</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>4. Η μεγαλύτερη πλατεία στο μέσο της Μέσης λεωφόρου.</td>
+        <td>
+          <select data-answer="Η αγορά του ιδρυτή (μεγάλη πλατεία)">
+            <option value="">--Επιλογή--</option>
+            <option>Η αγορά του ιδρυτή (μεγάλη πλατεία)</option>
+            <option>Οι αγορές των αυτοκρατόρων</option>
+            <option>Υπαίθριες αγορές</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>5. Οι αγορές των αυτοκρατόρων Θεοδόσιου και Αρκάδιου.</td>
+        <td>
+          <select data-answer="Οι αγορές των αυτοκρατόρων">
+            <option value="">--Επιλογή--</option>
+            <option>Οι αγορές των αυτοκρατόρων</option>
+            <option>Τοξωτές στοές</option>
+            <option>Μέση λεωφόρος</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>6. Ο μεγάλος δρόμος που διέσχιζε την Πόλη.</td>
+        <td>
+          <select data-answer="Μέση λεωφόρος (μεγάλος δρόμος)">
+            <option value="">--Επιλογή--</option>
+            <option>Μέση λεωφόρος (μεγάλος δρόμος)</option>
+            <option>Πλατείες και αγορές</option>
+            <option>Επτάλοφη</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>7. Οι τοξωτές στοές με καταστήματα.</td>
+        <td>
+          <select data-answer="Τοξωτές στοές με καταστήματα">
+            <option value="">--Επιλογή--</option>
+            <option>Τοξωτές στοές με καταστήματα</option>
+            <option>Υπαίθριες αγορές</option>
+            <option>Μέση λεωφόρος</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>8. Οι υπαίθριες αγορές που λειτουργούσαν κάποιες μέρες.</td>
+        <td>
+          <select data-answer="Υπαίθριες αγορές">
+            <option value="">--Επιλογή--</option>
+            <option>Υπαίθριες αγορές</option>
+            <option>Τοξωτές στοές</option>
+            <option>Οι αγορές των αυτοκρατόρων</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>9. Ποιοι πουλούσαν στις υπαίθριες αγορές;</td>
+        <td>
+          <select data-answer="Παραγωγοί και βιοτέχνες">
+            <option value="">--Επιλογή--</option>
+            <option>Παραγωγοί και βιοτέχνες</option>
+            <option>Μόνο οι πλανόδιοι</option>
+            <option>Οι έμποροι μόνο</option>
+          </select>
+        </td>
+    </tr>
+    <tr><td>10. Πού έμεναν οι πιο εύπορες οικογένειες;</td>
+        <td>
+          <select data-answer="Κοντά στην κύρια λεωφόρο (εύπορες οικογένειες)">
+            <option value="">--Επιλογή--</option>
+            <option>Κοντά στην κύρια λεωφόρο (εύπορες οικογένειες)</option>
+            <option>Στις υπαίθριες αγορές</option>
+            <option>Στις στοές μακριά από την αγορά</option>
+          </select>
+        </td>
+    </tr>
+  </table>
+
+  <button id="checkBtn">Έλεγχος</button>
+
+  <footer>Δημιουργός: <strong>ΧΑΡΑΛΑΜΠΟΣ ΔΙΑΜΑΝΤΗΣ</strong></footer>
+</div>
+
+<script>
+document.getElementById('checkBtn').addEventListener('click', ()=>{
+  const selects = document.querySelectorAll('select');
+  let correct = 0;
+  selects.forEach(sel=>{
+    const user = sel.value;
+    const answer = sel.dataset.answer;
+    if(user === answer) {
+      sel.classList.add('correct');
+      sel.classList.remove('wrong');
+      correct++;
+    } else {
+      sel.classList.add('wrong');
+      sel.classList.remove('correct');
+    }
+  });
+  alert("Σωστές απαντήσεις: " + correct + " από 10");
+});
+</script>
+</body>
+</html>
